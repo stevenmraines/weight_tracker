@@ -1,0 +1,53 @@
+/*
+ *  WEIGHT LOSS STYLES
+ */
+h1,h2,h3,h4,h5,h6 {
+	margin: 10px;
+}
+
+.post-error, .post-success {
+	display: inline-block;
+	margin: 0 0 0 25px;
+	color: red;
+}
+
+.post-success {
+	color: lime;
+}
+ 
+#update-weight-container {
+	margin-top: 75px;
+}
+
+#chart-container-flex {
+	display: flex;
+	justify-content: space-around;
+}
+
+.rate {
+	display: block;
+	text-align: center;
+	margin: 8px 0;
+}
+
+.rate:first-child {
+	margin-top: 60px;
+}
+
+#inner-chart-container, #outer-rate-container {
+	padding: 7px;
+	border: 1px solid lightgray;
+}
+
+#rate-container label {
+	display: inline;
+}
+
+#rate-container input {
+	display: inline;
+	max-width: 100px;
+}
+
+.center-header {
+	text-align: center;
+}
